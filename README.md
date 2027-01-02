@@ -11,7 +11,7 @@ Software engineer from Dehradun, India, and a B.Tech Computer Science (AI & ML) 
 <img src="assets/contributions.svg" width="100%" alt="Thermal heatmap of GitHub contributions over the last 12 months, with a weekly activity waveform and streak statistics" />
 
 <!-- stats:start -->
-**771** contributions in the last 12 months, **1,172** since 2023, across **92** active days in the last year. Longest streak: **16** days. Top language: **TypeScript**.
+**772** contributions in the last 12 months, **1,173** since 2023, across **93** active days in the last year. Longest streak: **17** days. Top language: **TypeScript**.
 <!-- stats:end -->
 
 ## Projects
